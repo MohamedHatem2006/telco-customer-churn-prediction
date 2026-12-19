@@ -20,7 +20,7 @@ IBM Telco Customer Churn (7,043 customers, 21 columns). About 27% of customers c
 | Recall | 0.77 |
 | Precision | 0.50 |
 | F1-score | 0.61 |
-| ROC-AUC | 0.xx |
+| ROC-AUC | 0.832 |
 
 Without SMOTE the same model caught only 53% of churning customers (Recall 0.53). SMOTE trades some precision and accuracy for catching many more customers who are about to leave.
 
